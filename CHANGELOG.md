@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.5 (2026-12-15)
+
+- [c81e6f6](https://github.com/craigahobbs/element-model/commit/c81e6f6) - lint with simple-lint - the makefile stub no longer downloads eslint.config.js, and the eslint dev dependencies are replaced with simple-esm-lint
+
+- [428b707](https://github.com/craigahobbs/element-model/commit/428b707) - rename AGENTS.md to CLAUDE.md
+
+- [1f763bf](https://github.com/craigahobbs/element-model/commit/1f763bf) - use javascript-build SKILL.md from AGENTS.md
+
 ## 1.2.4 (2026-06-14)
 
 - [ff28928](https://github.com/craigahobbs/element-model/commit/ff28928) - misc fixes and perf improvements
